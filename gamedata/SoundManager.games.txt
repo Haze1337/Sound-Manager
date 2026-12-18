@@ -22,8 +22,7 @@
 				}
 				"linux64"
 				{
-					"signature"		"soundscape_flush"
-					"read"			""
+					"signature"		"CSoundscapeSystem::g_SoundscapeSystem"
 				}
 			}
 		}
@@ -83,6 +82,7 @@
 			{
 				"library"		"server"
 				"linux"			"@g_SoundscapeSystem"
+				"linux64"		"@g_SoundscapeSystem"
 			}
 		}
 
