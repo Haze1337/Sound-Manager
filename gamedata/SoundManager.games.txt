@@ -18,8 +18,7 @@
 				}
 				"linux"
 				{
-					"signature"		"soundscape_flush"
-					"read"			""
+					"signature"		"CSoundscapeSystem::g_SoundscapeSystem"
 				}
 				"linux64"
 				{
@@ -78,6 +77,12 @@
 				"windows64"     "\x48\x89\x5C\x24\x2A\x57\x48\x83\xEC\x30\x4C\x89\x7C\x24"
 				"linux"			"@_ZN15CStringRegistry11GetStringIDEPKc"
 				"linux64"       "@_ZN15CStringRegistry11GetStringIDEPKc"
+			}
+
+			"CSoundscapeSystem::g_SoundscapeSystem"
+			{
+				"library"		"server"
+				"linux"			"@g_SoundscapeSystem"
 			}
 		}
 
